@@ -36,33 +36,38 @@ restore_remote_theme() {
 	echo "✅ Remote theme restored"
 }
 
-# Function to open browser
 open_browser() {
-	# Cross-platform way to open browser
+	local url="http://127.0.0.1:4000/design-patterns-test/"
+
 	if command -v open >/dev/null 2>&1; then
 		# macOS
-		open http://127.0.0.1:4000/design-patterns-test/
+		open "$url" >/dev/null 2>&1
 	elif command -v xdg-open >/dev/null 2>&1; then
 		# Linux
-		xdg-open http://127.0.0.1:4000/design-patterns-test/
+		xdg-open "$url" >/dev/null 2>&1 &
 	elif command -v start >/dev/null 2>&1; then
 		# Windows
-		start http://127.0.0.1:4000/design-patterns-test/
+		start "$url" >/dev/null 2>&1
 	else
-		echo "🌐 Please open http://127.0.0.1:4000/design-patterns-test/ in your browser"
+		echo "🌐 Please open $url in your browser"
 	fi
 }
+
+if ! command -v bundle >/dev/null 2>&1; then
+	echo "❌ 'bundle' not found. Install Ruby and Bundler first (see README)."
+	exit 1
+fi
 
 # Cleanup function to restore theme on exit
 cleanup() {
 	echo ""
 	echo "🛑 Server stopped"
 	restore_remote_theme
-	exit 0
 }
 
 # Set up trap to restore theme on script exit
-trap cleanup EXIT INT TERM
+trap cleanup EXIT
+trap 'exit 130' INT TERM
 
 # Switch to local theme
 switch_to_local_theme
@@ -78,7 +83,11 @@ bundle exec jekyll serve "$@" &
 JEKYLL_PID=$!
 
 # Wait a moment for server to start
-sleep 3
+# Wait until the server responds (max ~30s)
+for _ in {1..30}; do
+	curl -s -o /dev/null http://127.0.0.1:4000/design-patterns-test/ && break
+	sleep 1
+done
 
 # Open browser
 open_browser
