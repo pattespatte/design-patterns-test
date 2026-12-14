@@ -17,7 +17,6 @@ Hjälp användaren att välja rätt datum och minska risken för felaktiga datum
 
 ## Använd inte mönstret när
 
-Beskrivning.
 
 ## Så fungerar mönstret
 
