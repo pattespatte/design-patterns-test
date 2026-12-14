@@ -1,66 +1,59 @@
-# Install
+# Gemensamma designmönster med god tillgänglighet
 
-## Ruby
+_Gemensamma designmönster med god tillgänglighet_ är ett samarbete mellan svenska myndigheter inom ramen för [eSam](https://www.esamverka.se/). Vi vill ge dig förutsättningar för enhetliga och tillgängliga digitala tjänster. Här delar vi mönstren som hjälper dig att bygga sådana tjänster. Mönstren är inspirerade av [GOV.UK Design System](https://design-system.service.gov.uk/patterns/) och anpassade för svenska förhållanden.
 
-```bash
+## Utforska webbplatsen
 
-# Check your Ruby version (needs to be 2.5 or higher)
+Läs mönstren på [webbplatsen](https://pattespatte.github.io/design-patterns-test/) – du behöver inte installera något för att läsa dem. På sidan [Om webbplatsen](docs/om-webbplatsen.md) kan du läsa mer om bakgrunden och våra principer.
 
-ruby -v
+Varje mönster innehåller:
 
-# Check if Bundler is installed
+- när mönstret ska användas
+- hur mönstret ska användas
+- vilka tillgänglighetsriktlinjer som gäller
+- var du hittar relaterade resurser
 
-bundler -v
+## Bidra
 
-# If not installed, install it
+Du kan redigera alla sidor direkt i GitHub – du behöver ingen särskild mjukvara. Läs [Redigera innehåll](docs/editing.md) om du till exempel vill rätta ett fel eller lägga till ett nytt mönster.
 
-gem install bundler
+Har du frågor eller förslag? Kontakta arbetsgruppen via [GitHub Issues](https://github.com/pattespatte/design-patterns-test/issues).
 
-# Install rbenv to manage Ruby versions
+## Kom igång lokalt
 
-brew install rbenv ruby-build
+Vill du köra webbplatsen på din egen dator? Då behöver du Ruby 3.2.2, som anges i `.ruby-version`, och Bundler. Bundler är ett verktyg som installerar de paket som anges i `Gemfile` åt dig.
 
-# Install the latest Ruby
+1. Kontrollera din Ruby-version:
 
-rbenv install 3.2.2
-rbenv global 3.2.2
+   ```bash
+   ruby -v
+   ```
 
-# Verify
+   Använder du versionshanteraren rbenv installerar du versionen med `rbenv install 3.2.2` och `rbenv global 3.2.2`.
 
-ruby -v
-```
+2. Installera paketen:
 
-## Dependencies from Gemfile
+   ```bash
+   gem install bundler
+   bundle install
+   ```
 
-```bash
-## 🛠️ Install Bundler
+3. Starta servern:
 
-gem install bundler
-gem install github-pages -v 232
-gem install jekyll-livereload
-```
+   ```bash
+   ./_scripts/start-local-server.sh --livereload
+   ```
 
-## 🚀 Start local server
+   Skriptet öppnar sidan i din webbläsare. Adressen är http://localhost:4000/design-patterns-test/ om sidan inte öppnas automatiskt.
 
-```bash
-# Option 1
-# Start with live reload and automatic theme reset (http://localhost:4000/design-patterns-test/)
-./_scripts/start-local-server.sh --livereload
-
-# Option 2
-# With shorter local URL (http://localhost:4000)
-# ./_scripts/start-local-server.sh --baseurl="" --livereload
-
-# Option 3
-# If you want to access from other devices on the network (http://localhost:4000, http://192.168.0.100:4000 etc.)
-# ./_scripts/start-local-server.sh --host 0.0.0.0 --livereload
-```
-
-> The script automatically switches to the local theme before starting and restores the remote theme when stopped. It works across macOS, Linux, and Windows.
-
-Remember to set this back in `_config.yml` to remote template before checking in updates:
+Vill du i stället ha en kortare adress eller öppna sidan från andra enheter i nätverket? Kör då något av dessa kommandon i stället för standardkommandot ovan:
 
 ```bash
-remote_theme: just-the-docs/just-the-docs@v0.10.1
-# theme: just-the-docs
+# Kortare adress (http://localhost:4000)
+./_scripts/start-local-server.sh --baseurl="" --livereload
+
+# Från andra enheter i nätverket
+./_scripts/start-local-server.sh --host 0.0.0.0 --livereload
 ```
+
+Startskriptet växlar automatiskt till ett tema för lokal utveckling när det startar. Det återställer sedan det publicerade temat när du stoppar det. Det fungerar på macOS, Linux och Windows.
