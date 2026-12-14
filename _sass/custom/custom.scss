@@ -299,6 +299,14 @@ html.dark .color-mode-toggle__option {
 
 .site-title {
 	font-weight: 700;
+	flex-wrap: wrap;
+	gap: .15em .4em;
+}
+
+.site-title-logo {
+	height: 1.5em;
+	width: auto;
+	flex: none;
 }
 
 .site-footer {

@@ -9,9 +9,9 @@ status: utkast
 
 <div class="kommentar publik"><p>Detta är ett test. Redogörelsen är automatiskt genererad och kommer att skapas på ett korrekt sätt webbplatsen blir officiell och har ett komplett innehåll.</p></div>
 
-# Tillgänglighet för Statliga designmönster
+# Tillgänglighet för eSam designmönster
 
-Den här webbplatsen drivs av _Arbetsgruppen för statliga designmönster_ och vi vill att så många som möjligt ska kunna använda den. På den här sidan beskriver vi hur webbplatsen uppfyller lagen om tillgänglighet till digital offentlig service, eventuella kända tillgänglighetsproblem och hur du kan rapportera brister till oss.
+Den här webbplatsen drivs av _Arbetsgruppen för eSam designmönster_ och vi vill att så många som möjligt ska kunna använda den. På den här sidan beskriver vi hur webbplatsen uppfyller lagen om tillgänglighet till digital offentlig service, eventuella kända tillgänglighetsproblem och hur du kan rapportera brister till oss.
 
 ## Hur tillgänglig är webbplatsen?
 

@@ -1,9 +1,8 @@
-
 ---
 layout: default
 title: E-postadress
 parent: Designmönster
-status: opublicerad
+status: granskning
 nav_order: 102
 ---
 
@@ -30,7 +29,7 @@ Beskrivning.
 - Fk har oftast ordet mejladress
 - Aldrig mailadress. Att det följer myndighetens tonalitet?
 - Viktigast att det är samma inom resp myndighet
-- Frågelådan (både mejl och e-post är godkänt enl frågelådan, Institutet för språk och folkminnen (Isof)
+- Frågelådan (både mejl och e-post är godkänt enl frågelådan, Institutet för språk och folkminnen (Isof))
 - Felmeddelande, ska vara vänligt.
   - Bra exempel:
     - Kontrollera att din mejladress (e-postadress) stämmer
@@ -51,5 +50,4 @@ Beskrivning.
 
 - Valideringstexten bör vara ovanför och inte under, men också att fältet är annan färg, att inte bara ha färg utan också ikon
 - Om det går att spåra vad användaren har gjort för fel och det går att skriva ut vad som borde rättas.
-- Exempel på att ge ett förslag på vad som kan vara rätt:
-  - 
+- Exempel på att ge ett förslag på vad som kan vara rätt
