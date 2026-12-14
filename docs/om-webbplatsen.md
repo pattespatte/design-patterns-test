@@ -19,7 +19,7 @@ has_children: true
 
 ## Färgläge
 
-Webbplatsen följer som standard färgläget i ditt operativsystem – ljust eller mörkt. Med knappen ljust, mörkt och system uppe till höger väljer du själv om webbplatsen alltid ska visas i ljust eller mörkt läge, eller om den ska fortsätta följa systemet. Ditt val sparas i webbläsaren tills du rensar webbplatsdata.
+Webbplatsen följer som standard färgläget i ditt operativsystem – ljust eller mörkt. Med färglägesväljaren uppe till höger väljer du själv om webbplatsen alltid ska visas i ljust läge, alltid i mörkt läge, eller om den ska fortsätta följa systemets läge. Ditt val sparas i webbläsaren tills du rensar webbplatsdata.
 
 ## Kontakt
 
