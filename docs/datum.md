@@ -11,11 +11,9 @@ nav_header: Fråga användare efter…
 
 # Datum
 
-Hjälp användaren att välja rätt datum och minska risken för felaktiga datumformat.
-
 ## Använd mönstret när
 
-Beskrivning.
+Hjälp användaren att välja rätt datum och minska risken för felaktiga datumformat.
 
 ## Använd inte mönstret när
 
