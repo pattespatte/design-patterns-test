@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Om webbplatsen
-nav_order: 900
+nav_order: 30
 has_children: true
 ---
 

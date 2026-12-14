@@ -3,7 +3,7 @@ layout: default
 title: Sandlåda (för test)
 parent: Designmönster
 status: granskning
-nav_order: 190
+nav_order: 200
 ---
 
 # Sandlåda – en sida där man kan testa hursomhelst 👩‍🎨

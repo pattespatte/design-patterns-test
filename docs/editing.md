@@ -2,7 +2,7 @@
 layout: default
 title: Redigera innehåll
 parent: Om webbplatsen
-nav_order: 1
+nav_order: 10
 ---
 
 # Redigera innehåll
@@ -62,6 +62,11 @@ Tillgängliga statusar:
 | `granskning` | Blå | Sidan är redo för granskning |
 | `godkänd` | Grön | Sidan är godkänd |
 | `utgått` | Röd | Sidan är inte längre aktuell |
+| `opublicerad` | Lila | Sidan ska aldrig visas i menyn, inte heller i granskningsläget |
+
+Skillnaden mellan `granskning` och `opublicerad` handlar om menyn: en sida med status `granskning` är dold i menyn som standard, men blir synlig i granskningsläget när du lägger till `?review` i webbadressen (se [Granskningsläge](#granskningsläge) längre ned) — använd den när sidan är färdig att lämnas till granskare. En sida med status `opublicerad` är dold i menyn alltid, även i granskningsläget — använd den för sidor som ligger parkerade och inte hör hemma i granskningsflödet.
+
+Ingen av de båda statusarna hindrar att sidan byggs eller nås via en direktlänk. Vill du att sidan inte ska byggas alls, använd i stället `published: false` (se [Gör en dold sida synlig](#gör-en-dold-sida-synlig) ovan).
 
 ![Exempel på front matter högst upp i en fil](/design-patterns-test/assets/images/redigera-front-matter.webp)
 
@@ -104,7 +109,7 @@ layout: default
 title: Namn på mönstret
 parent: Designmönster
 status: utkast
-nav_order: 150
+nav_order: 220
 ---
 
 **Fråga användare efter**
@@ -132,7 +137,7 @@ Lägg till exempel om det finns.
 - Länkar till källor och standarder
 ```
 
-Välj `nav_order` utifrån var sidan ska hamna i menyn — ett tal mellan 100 och 900 bestämmer ordningen.
+Välj `nav_order` utifrån var sidan ska hamna i menyn — numren går i steg om 10 med början på 10 (10, 20, 30 …), så ge sidan det steg som motsvarar platsen i menyn. Ska sidan hamna sist tar du nästa lediga steg efter den sista sidan i serien.
 
 ![Skapande av ny fil i docs-mappen](/design-patterns-test/assets/images/redigera-skapa-ny-fil.webp)
 

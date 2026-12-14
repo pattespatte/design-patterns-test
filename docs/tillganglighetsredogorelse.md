@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Tillgänglighetsredogörelse
-nav_order: 1
+nav_order: 20
 parent: Om webbplatsen
 has_children: false
 status: utkast

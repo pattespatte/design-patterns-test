@@ -2,7 +2,7 @@
 layout: home
 title: Hem
 status: utkast
-nav_order: 1
+nav_order: 10
 ---
 
 # Digital tillgänglighet och inkluderande design
