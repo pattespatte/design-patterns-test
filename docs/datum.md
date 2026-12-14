@@ -29,9 +29,6 @@ Sättet vi frågar efter datum beror på situationen. Användaren kan behöva fy
 4. relativa datum, som ”4 dagar från idag” eller ”onsdag förra veckan”
 5. återkommande datum – t.ex. varje torsdag.
 
-{: .kommentar}
-> Behöver denna finnas med?
-
 I vissa fall kan du behöva be användaren att välja ett datum från ett givet urval.
 
 ### 1. Ber om ett datum som användaren kommer ihåg
