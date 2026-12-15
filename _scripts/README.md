@@ -2,29 +2,28 @@
 
 This directory contains utility scripts for the design-patterns-test project.
 
-## start-server.sh
+## start-local-server.sh
 
-A cross-platform script to start the Jekyll development server with automatic theme management.
+A cross-platform script to start the Jekyll development server with the local theme.
 
 ### Features
 
-- Automatically switches to local theme before starting the server
-- Automatically restores remote theme when the server stops (using trap)
+- Uses the local `just-the-docs` gem theme via `--config _config.yml,_config.local.yml`, so the tracked `_config.yml` (with `remote_theme` for GitHub Pages) is never modified and needs no restoring
 - Cross-platform browser opening (macOS, Linux, Windows)
-- Passes all arguments to the Jekyll serve command
+- Passes all arguments to the Jekyll serve command, unless you supply your own `--config`
 - Provides clear status messages
 
 ### Usage
 
 ```bash
 # Start with live reload
-./_scripts/start-server.sh --livereload
+./_scripts/start-local-server.sh --livereload
 
 # With shorter local URL
-./_scripts/start-server.sh --baseurl="" --livereload
+./_scripts/start-local-server.sh --baseurl="" --livereload
 
 # Access from other devices on the network
-./_scripts/start-server.sh --host 0.0.0.0 --livereload
+./_scripts/start-local-server.sh --host 0.0.0.0 --livereload
 ```
 
-The script handles all the theme switching that was previously done manually with awk commands.
+The local theme comes solely from `_config.local.yml` (`theme: just-the-docs` plus `remote_theme: false`); GitHub Pages ignores that file and always builds with `remote_theme` from `_config.yml`.

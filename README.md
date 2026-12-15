@@ -56,4 +56,4 @@ Vill du i stället ha en kortare adress eller öppna sidan från andra enheter i
 ./_scripts/start-local-server.sh --host 0.0.0.0 --livereload
 ```
 
-Startskriptet växlar automatiskt till ett tema för lokal utveckling när det startar. Det återställer sedan det publicerade temat när du stoppar det. Det fungerar på macOS, Linux och Windows.
+Startskriptet startar Jekyll med `_config.local.yml` ovanpå `_config.yml`, så att det lokala temat (gem-paketet `just-the-docs`) används lokalt medan GitHub Pages använder `remote_theme` i `_config.yml`. `_config.yml` ändras aldrig av skriptet, så det finns inget att återställa när du stoppar servern. Vill du starta servern själv i stället för via skriptet går det bra med `bundle exec jekyll serve --livereload --config _config.yml,_config.local.yml`. Det fungerar på macOS, Linux och Windows.

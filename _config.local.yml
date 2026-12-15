@@ -1,0 +1,5 @@
+# Local development override — NOT used by GitHub Pages (which reads only _config.yml).
+# Used via: bundle exec jekyll serve --config _config.yml,_config.local.yml
+theme: just-the-docs
+# Must be false, not null: Jekyll's config merge keeps the old value when the new one is nil, so null would leave remote_theme active.
+remote_theme: false
