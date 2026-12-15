@@ -9,7 +9,7 @@ has_children: true
 
 ## Bakgrund
 
-"Gemensamma designmönster med god tillgänglighet" är ett samarbete mellan svenska myndigheter för att skapa enhetliga och tillgängliga digitala tjänster.
+"Gemensamma designmönster med god tillgänglighet" är ett samarbete mellan svenska myndigheter inom ramen för [eSam](https://www.esamverka.se/). Arbetet syftar till att ge förutsättningar för enhetliga och tillgängliga digitala tjänster.
 
 ## Våra principer
 
