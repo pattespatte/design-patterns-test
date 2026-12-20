@@ -68,6 +68,16 @@ a:hover {
 	vertical-align: .15rem;
 }
 
+.site-button:focus-visible {
+	outline: 3px solid #1d70b8;
+	outline-offset: -4px; // negative offset keeps the whole ring inside the link
+	border-radius: 2px;   // optional: softer corners
+}
+
+html.dark .site-button:focus-visible {
+	outline-color: #5e9ce6;
+}
+
 .label:not(g),
 .label-blue:not(g) {
 	position: relative;
