@@ -1,0 +1,9 @@
+{% comment %}
+Banner som visar att granskningsläget (?review) är aktivt.
+Visas på alla sidor så fort URL-parametern review finns med,
+via klassen html.review-mode som sätts av components/review-mode.html.
+{% endcomment %}
+<div class="review-banner">
+	<span class="review-banner-label">Granskningsläge</span>
+	<span class="review-banner-text">?review är aktivt – du ser kommentarer och sidor som har status <code>granskning</code>.</span>
+</div>

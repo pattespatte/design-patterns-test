@@ -488,7 +488,6 @@ html.dark {
 .kommentar {
 	display: none;
 	position: relative;
-	margin: 1.5rem 0 1.5rem 0.5rem;
 	padding: 1rem 1.25rem 0.75rem;
 	border: none;
 	border-left: 4px solid #e6c200;
@@ -605,6 +604,10 @@ html.dark .kommentar {
 	.kommentar {
 		display: none;
 	}
+
+	.review-banner {
+		display: none;
+	}
 }
 
 // =============================================================================
@@ -628,6 +631,11 @@ html.review-mode .nav-list-item[data-status="granskning"] {
 }
 
 // Godkänd-badget visas bara i granskningsläge (?review)
+// Mörkare grön än temats #009c7b för god kontrast mot vit text (WCAG AA)
+.label-green:not(g) {
+	background-color: #007a5f;
+}
+
 .status-label .label-green {
 	display: none;
 }
@@ -695,6 +703,47 @@ html.dark .btn.js-toggle-comments {
 		min-height: 44px;
 		padding: 8px;
 	}
+}
+
+// Review mode banner (?review) – talar om att granskningsläget är aktivt
+.review-banner {
+	display: none;
+	align-items: baseline;
+	gap: 0.75rem;
+	font-size: 0.9375em;
+	flex-wrap: wrap;
+	margin: auto auto 1rem;
+	padding: 0.5rem 1rem;
+	background: #fff9c4;
+	border-bottom: 1px solid #e6c200;
+	color: #333;
+	line-height: 1.4;
+
+	.review-banner-label {
+		font-weight: 700;
+	}
+}
+
+html.review-mode .review-banner {
+	display: flex;
+
+	// Upphäv brödsmulornas negativa marginal så bannern inte kolliderar med dem
+	+ .breadcrumb-nav {
+		margin-top: 0;
+	}
+}
+
+// Kodstil i bannern (granskning som code-element)
+.review-banner code {
+	padding: 0 0.25em;
+	background: rgba(0, 0, 0, 0.08);
+	border-radius: 3px;
+}
+
+html.dark .review-banner {
+	background: #3d3920;
+	border-bottom-color: #6b5f2e;
+	color: #e8e4d8;
 }
 
 // =============================================================================

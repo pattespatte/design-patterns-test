@@ -25,6 +25,8 @@ Källa: https://github.com/just-the-docs/just-the-docs/blob/main/_layouts/defaul
 		{% include components/header.html %}
 
 		<div id="main-content-wrap" class="main-content-wrap">
+			{% include components/review-banner.html %}
+
 			{% comment %} Breadcrumbs {% endcomment %}
 			{% unless page.url == "/" %}
 			{% if page.parent %}
