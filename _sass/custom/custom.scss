@@ -627,6 +627,15 @@ html.review-mode .nav-list-item[data-status="granskning"] {
 	display: block;
 }
 
+// Godkänd-badget visas bara i granskningsläge (?review)
+.status-label .label-green {
+	display: none;
+}
+
+html.review-mode .status-label .label-green {
+	display: inline-block;
+}
+
 // Review mode toggle button
 .btn.js-toggle-comments {
 	display: flex;

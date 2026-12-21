@@ -2,6 +2,7 @@
 layout: default
 title: Redigera innehåll
 parent: Om webbplatsen
+status: godkänd
 nav_order: 10
 ---
 
