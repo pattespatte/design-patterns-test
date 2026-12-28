@@ -15,20 +15,18 @@ nav_header: Fråga användare efter…
 
 Hjälp användaren att välja rätt datum och minska risken för felaktiga datumformat.
 
-## Använd inte mönstret när
-
-
 ## Så fungerar mönstret
 
 Sättet vi frågar efter datum beror på situationen. Användaren kan behöva fylla i följande typer av datum:
 
-1. ett datum som användaren kommer ihåg till exempel en födelsedag
-2. ett datum som finns i ett dokument som användaren har till hands, till exempel ett inflyttningsdatum i ett hyreskontrakt eller pass
-3. ungefärliga datum, som "december 2024"
-4. relativa datum, som ”4 dagar från idag” eller ”onsdag förra veckan”
-5. återkommande datum – t.ex. varje torsdag.
+1. ett datum som användaren kommer ihåg, till exempel en födelsedag.
+2. ett datum som finns i ett dokument som användaren har till hands, till exempel ett inflyttningsdatum i ett hyreskontrakt.
+3. ungefärliga datum, till exempel "december 2024".
+4. relativa datum, till exempel "4 dagar från idag" eller "onsdag förra veckan".
+5. återkommande datum, till exempel "varje torsdag".
+6. ett datumintervall, till exempel när en anställning började och slutade.
 
-I vissa fall kan du behöva be användaren att välja ett datum från ett givet urval.
+Ibland kan du låta användaren välja mellan några datum i stället för att själv skriva in ett datum. Det kan till exempel vara lättare att välja ett datum i en kalender när användaren minns vilken veckodag något hände, men inte det exakta datumet.
 
 ### 1. Ber om ett datum som användaren kommer ihåg
 
@@ -72,6 +70,10 @@ Använd endast en kalenderkontroll om användare behöver:
 
 Gör aldrig en kalenderkomponent som är beroende av JavaScript som det enda inmatningsalternativet. Tillåt användare att ange datum i en textinmatning samt använda komponenten.
 
+### 6. Be om datumintervall
+
+Fråga efter både start- och slutdatum när du behöver veta vilken period något gäller.
+
 ### Hur man skriver datum
 
 {: .kommentar}
@@ -83,3 +85,10 @@ Gör aldrig en kalenderkomponent som är beroende av JavaScript som det enda inm
 > Se stilen GOV.UK för att skriva [datum och datumintervall](https://design-system.service.gov.uk/patterns/dates/).
 
 Om du anger ett exempeldatum, använd 13 eller mer för dagen och 9 eller mindre för månaden - till exempel '27 3 2007'. Detta hjälper användare att ange datumet i rätt ordning och visar dem att de inte behöver inkludera inledande nollor.
+
+## Exempel från myndigheter
+
+### eferensimplementation från Försäkringskassan
+
+Försäkringskassans datumväljare visar ett exempel på hur användaren kan välja datum i en kalender. Dokumentationen beskriver bland annat när kalendern är användbar och hur den fungerar på olika skärmstorlekar.
+[Läs om Försäkringskassans datumväljare](https://forsakringskassan.github.io/designsystem/latest/components/input/fdatepickerfield.html)
