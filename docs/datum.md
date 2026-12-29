@@ -30,8 +30,11 @@ Sättet vi frågar efter datum beror på situationen. Användaren kan behöva fy
 
 ### 1. Fråga efter ett datum som användaren kommer ihåg
 
-Det kan till exempel handla om ett födelsedatum eller ett datum då något hände.
-Låt användaren skriva datumet på ett sätt som känns naturligt. Acceptera gärna flera vanliga datumformat, till exempel 1985-03-07, 19850307 eller 1985/03/07.
+Det kan till exempel handla om ett födelsedatum eller ett datum då något hände. Låt användaren skriva datumet på ett sätt som känns naturligt. 
+Acceptera gärna flera vanliga datumformat, till exempel: 
+- 1985-03-07 
+- 19850307 
+- 1985/03/07
 
 Visa gärna ett exempel på datumformatet så att användaren förstår hur datumet kan skrivas.
 
