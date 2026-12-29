@@ -13,7 +13,7 @@ nav_header: Fråga användare efter…
 
 ## Använd mönstret när
 
-Hjälp användaren att välja rätt datum och minska risken för felaktiga datumformat.
+Du behöver ta reda på vilket datum eller vilken tidsperiod något gäller. Hjälp användaren att förstå vilket datum du frågar efter och hur exakt svaret behöver vara.
 
 ## Så fungerar mönstret
 
@@ -27,8 +27,6 @@ Sättet vi frågar efter datum beror på situationen. Användaren kan behöva fy
 
 {: .kommentar}
 > 6. Återkommande datum
-
-Ibland kan du låta användaren välja mellan några datum i stället för att själv skriva in ett datum. Det kan till exempel vara lättare att välja ett datum i en kalender när användaren minns vilken veckodag något hände, men inte det exakta datumet.
 
 ### 1. Fråga efter ett datum som användaren kommer ihåg
 
@@ -45,13 +43,13 @@ Om möjligt, låt användaren skriva datumet på samma sätt som det står i dok
 
 ### 3. Fråga efter ungefärliga datum
 
-Låt användaren skriva in ett ungefärligt datum när hen inte känner till eller har svårt att komma ihåg det exakta datumet.
+Låt användaren skriva en månad och ett år när det räcker med ett ungefärligt datum. Var tydlig med hur exakt datumet behöver vara.
 
 Om frågan till exempel gäller när användaren blev av med sitt pass kan det räcka att skriva ”december 2026”.
 
 ### 4. Fråga efter relativa datum
 
-Du kan behöva fråga efter ett relativt datum, det vill säga ett datum i förhållande till idag eller en annan dag. Låt användaren skriva eller välja relativa datum som "i morgon" eller "1 dag innan". 
+Du kan behöva fråga efter ett relativt datum, det vill säga ett datum i förhållande till idag eller en annan dag. Låt användaren skriva eller välja relativa datum som "i morgon" eller "om två veckor". 
 
 Relativa datum kan behövas om en användare till exempel ställer in en påminnelse.
 
@@ -61,7 +59,7 @@ Fråga efter både startdatum och slutdatum när du behöver veta vilken period 
 
 Om perioden fortfarande pågår ska användaren kunna välja det i stället för att fylla i ett slutdatum.
 
-Om det är otydligt, förklara vad startdatumet och slutdatumet handlar om.
+Förklara vad startdatumet och slutdatumet gäller om det inte är tydligt.
 
 {: .kommentar}
 > ### 6. Återkommande datum"
