@@ -69,7 +69,7 @@ Förklara vad startdatumet och slutdatumet gäller om det inte är tydligt.
 >
 > Till exempel varje torsdag.
 
-## Hjälp användare att välja ett datum
+### Hjälp användare att välja ett datum
 
 Låt användaren välja datum i en kalender när det är lättare än att skriva in datumen själv. En datumväljare med både kalender och textfält kan till exempel vara användbar:
 
