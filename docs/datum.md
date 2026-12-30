@@ -2,7 +2,7 @@
 layout: default
 title: Datum
 parent: Designmönster
-status: KLAR
+status: klar
 nav_order: 10
 nav_header: Fråga användare efter…
 ---
