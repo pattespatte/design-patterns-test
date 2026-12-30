@@ -47,6 +47,22 @@ Du hittar den genom att välja Inmatning/Inmatningsfält och sedan Personnummer 
 - [Förlåtande inmatning av personnummer i Försäkringskassans designsystem](https://designsystem.forsakringskassan.se/latest/components/input/ftextfield.html)
 - [Förlåtande inmatning av personnummer, källkod](https://github.com/Forsakringskassan/fkds-pnr)
 
-## Forskning/användartestning av mönstret
+## Användartester och standarder
 
-Kapitel 7.5.4 Korrigering av misstag och fel i ISO-standarden [SS-EN ISO 21801-1:2021 – Kognitiv tillgänglighet – Del 1: Allmänna riktlinjer](https://www.sis.se/produkter/halso-och-sjukvard/hjalpmedel-for-personer-med-funktionsnedsattning/hjalpmedel-for-personer-med-funktionsnedsattningar/ss-en-iso-21801-120212/).
+### SS-EN ISO 21801-1:2021 – Kognitiv tillgänglighet, del 1: Allmänna riktlinjer
+
+Avsnitt 7.5.2, Undvika misstag, beskriver hur system kan förebygga misstag, upptäcka inmatningsfel och hjälpa användaren att rätta dem.
+
+[Läs mer om standarden hos SIS](https://www.sis.se/produkter/halso-och-sjukvard/hjalpmedel-for-personer-med-funktionsnedsattning/hjalpmedel-for-personer-med-funktionsnedsattningar/ss-en-iso-21801-120212/)
+
+#### Tillgång till standarden via PTS
+
+För att fler ska kunna använda standarden har PTS köpt loss ISO 21801–1:2020. Det innebär att du som arbetar med digital utveckling nu har möjlighet att ta del av den kostnadsfritt.
+
+[Standarder för tillgänglighet, användbarhet och kognition Svenska institutet för standarder, SIS](https://www.sis.se/standarder/kpenstandard/forkopta-standarder/pts/)
+
+### W3C COGA – Making Content Usable for People with Cognitive and Learning Disabilities
+
+Avsnitt 4.5.8, Accept different input formats, tar upp vikten av att formulär accepterar olika skrivsätt och inte markerar dem som fel.
+
+[Läs avsnittet hos W3C](https://www.w3.org/TR/coga-usable/)
