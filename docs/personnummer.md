@@ -14,15 +14,13 @@ Fråga användare efter personnummer.
 
 ## Använd mönstret när
 
-När vi behöver ta reda på ett personnummer.
+Du behöver fråga användaren efter ett svenskt personnummer. Mönstret gäller även samordningsnummer.
 
-## Använd inte mönstret när
-
-Fråga bara efter personnummer när det verkligen behövs.
+Fråga bara efter personnummer eller samordningsnummer när du behöver uppgiften för ett tydligt ändamål.
 
 ## Så fungerar mönstret
 
-Hjälp användare genom att erbjuda förlåtande formulär där användare kan mata in de vanligast förekommande varianterna av personnummer:
+Låt användaren skriva personnumret eller samordningsnumret på ett sätt som känns naturligt. Acceptera flera vanliga skrivsätt (förlåtande inmatning):
 
 - ååååmmdd-nnnn
 - ååmmdd-nnnn
@@ -31,24 +29,25 @@ Hjälp användare genom att erbjuda förlåtande formulär där användare kan m
 - ååååmmdd nnnn
 - ååmmdd nnnn
 
-Oavsett vilken variant användare matar in korrigeras det automatiskt till rätt format i koden med ett förlåtande formulär.
+Från det år personen fyller 100 år används ett plustecken i stället för bindestreck i personnummer.
+ 
+Samordningsnummer har samma grundstruktur som personnummer, men siffran för födelsedagen är 60 högre än den faktiska födelsedagen. 
+ 
+Se till att tjänsten kan hantera både personnummer och samordningsnummer utan att användaren behöver känna till skillnaden.
+ 
+Kontrollera att numret följer reglerna för personnummer eller samordningsnummer, inklusive kontrollsiffran.
 
-En del användare kan behöva ett exempel för hur inmatningen kan se ut. Använd små bokstäver (gemener) i exemplet, så som åååå istället för ÅÅÅÅ.
+Vissa användare kan behöva ett exempel på hur numret kan skrivas, även när inmatningen är förlåtande. Använd små bokstäver (gemener) i exemplet, till exempel ååmmdd-nnnn.
 
-## Exempel hur inmatning kan se ut
+## Exempel från myndigheter
 
-### 0-99 år
+### Referensimplementation från Försäkringskassan
 
-![Exempel på inmatning av personnummer för åldrar 0–99 år](../assets/images/personnummer-exempel-1-4.webp)
+Försäkringskassans designsystem har en referensimplementation för förlåtande inmatning av personnummer och samordningsnummer.
+Du hittar den genom att välja Inmatning/Inmatningsfält och sedan Personnummer i typväljaren.
 
-### 100 år eller äldre
-
-![Exempel på inmatning av personnummer för åldrar 100 år eller äldre](../assets/images/personnummer-exempel-2-4.webp)
-
-## Referensimplementation
-
-- Förlåtande inmatning av personnummer, källkod – Försäkringskassans designsystem: <https://github.com/Forsakringskassan/fkds-pnr>
-- Gäller även samordningsnummer.
+- [Förlåtande inmatning av personnummer i Försäkringskassans designsystem](https://designsystem.forsakringskassan.se/latest/components/input/ftextfield.html)
+- [Förlåtande inmatning av personnummer, källkod](https://github.com/Forsakringskassan/fkds-pnr)
 
 ## Forskning/användartestning av mönstret
 
