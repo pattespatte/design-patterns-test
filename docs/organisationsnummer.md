@@ -3,7 +3,7 @@ layout: default
 title: Organisationsnummer
 parent: Designmönster
 status: utkast
-nav_order: 180
+nav_order: 35
 ---
 
 **Fråga användare efter**
