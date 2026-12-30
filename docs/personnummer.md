@@ -2,7 +2,7 @@
 layout: default
 title: Personnummer
 parent: Designmönster
-status: Klar
+status: KLAR
 nav_order: 40
 ---
 
