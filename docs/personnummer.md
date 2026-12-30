@@ -33,7 +33,7 @@ Låt användaren skriva personnumret eller samordningsnumret på ett sätt som k
 - Samordningsnummer har samma grundstruktur som personnummer, men siffran för födelsedagen är 60 högre än den faktiska födelsedagen. 
 - Se till att tjänsten kan hantera både personnummer och samordningsnummer. Användaren ska inte behöva känna till skillnaden.
 - Kontrollera att numret följer reglerna för personnummer eller samordningsnummer, inklusive kontrollsiffran.
-- Vissa användare kan behöva ett exempel på hur numret kan skrivas, även när inmatningen är förlåtande. Använd små bokstäver (gemener) i exemplet, till exempel ååmmdd-nnnn.
+- Vissa användare kan behöva ett exempel på hur numret kan skrivas, även när inmatningen är förlåtande. Använd små bokstäver (gemener) i exemplet, till exempel `ååmmdd-nnnn`.
 
 ## Exempel från myndigheter
 
